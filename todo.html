@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do | Anime Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-btn"><i class="fas fa-chevron-left"></i> BACK</a>
+        
+        <div class="glass-card">
+            <h2><i class="fas fa-calendar-day"></i> Mission Log</h2>
+            <div class="input-group">
+                <input type="date" id="todoDate">
+                <input type="text" id="todoTask" placeholder="Enter task...">
+                <button class="add-btn-3d todo-theme" onclick="addTodo()">ADD TASK</button>
+            </div>
+        </div>
+
+        <div id="todoContainer" class="list-container">
+            <!-- To-Dos will appear here -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
